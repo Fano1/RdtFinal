@@ -1,0 +1,10 @@
+.env
+__pycache__ 
+finalVideo/* 
+output/* 
+temp_audio.srt
+withoutsubtitle/* 
+stories.db
+client_secrets.json
+mycreds.json
+upload.py
